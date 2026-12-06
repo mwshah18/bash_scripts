@@ -42,6 +42,9 @@ else
     echo "No orphaned packages found."
 fi
 
+echo "=== Cleaning old cache packages (pacman)"
+paccache -r
+
 echo "=== Cleaning old journal logs ==="
 sudo journalctl --vacuum-time=2weeks
 
